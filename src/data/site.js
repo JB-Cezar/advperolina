@@ -1,15 +1,19 @@
 // Dados centrais do site — edite aqui telefone, e-mail, endereço etc.
 export const contato = {
-  nome: 'Dra. Perolina',
-  oab: 'OAB/UF 000.000',
-  telefone: '(00) 0000-0000',
-  whatsapp: '5500000000000', // só números, com DDI + DDD
-  email: 'contato@perolina.adv.br',
-  endereco: 'Rua Exemplo, 123 — Centro, Cidade/UF',
-  horario: 'Seg. a Sex. — 09:00 às 18:00',
+  nome: 'Dra. Perolina Cezar Neta Crescêncio',
+  nomeCurto: 'Dra. Perolina Crescêncio',
+  subtitulo: 'Advocacia & Consultoria',
+  oab: 'OAB/MT 00.000', // TODO: número real da OAB
+  telefone: '(65) 9 9999-0000', // TODO: número real
+  whatsapp: '5565999990000', // só números, com DDI + DDD — TODO
+  email: 'contato@perolinacrescencio.adv.br', // TODO
+  cidades: ['Cuiabá/MT', 'Primavera do Leste/MT'],
+  horario: 'Seg. a Sex. — 08:00 às 18:00',
   instagram: 'https://instagram.com/',
 }
 
+// Imagens sem pessoas (a foto do banner de referência NÃO é da Dra. Perolina).
+// Quando houver foto profissional dela, troque `sobre` pelo arquivo em src/assets.
 export const imagens = {
   hero: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=80',
   banner: 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=2000&q=80',
@@ -17,18 +21,26 @@ export const imagens = {
 }
 
 export const areas = [
-  { titulo: 'Direito de Família', icone: 'family', texto: 'Divórcio, guarda, pensão alimentícia, união estável e regulamentação de visitas.' },
-  { titulo: 'Inventário e Sucessões', icone: 'scroll', texto: 'Inventário judicial e extrajudicial, testamentos e planejamento sucessório.' },
-  { titulo: 'Direito Civil', icone: 'scale', texto: 'Contratos, responsabilidade civil, indenizações e cobranças.' },
-  { titulo: 'Direito do Consumidor', icone: 'cart', texto: 'Cobranças indevidas, negativação, produtos com defeito e serviços não prestados.' },
-  { titulo: 'Direito Imobiliário', icone: 'house', texto: 'Compra e venda, usucapião, locação, regularização e distrato.' },
-  { titulo: 'Leilão de Imóveis', icone: 'gavel', texto: 'Assessoria na arrematação e defesa de quem teve o imóvel levado a leilão.' },
-  { titulo: 'Direito do Trabalho', icone: 'briefcase', texto: 'Verbas rescisórias, horas extras, assédio e reconhecimento de vínculo.' },
+  { titulo: 'Direito Bancário', icone: 'bank', texto: 'Defesa em ações de cobrança, execução e monitórias.' },
+  { titulo: 'Gestão do Passivo Bancário', icone: 'handshake', texto: 'Renegociação e reestruturação de dívidas.' },
+  { titulo: 'Revisão de Contratos', icone: 'contract', texto: 'Análise de juros, encargos e cláusulas abusivas.' },
+  { titulo: 'Busca e Apreensão', icone: 'car', texto: 'Defesa em processos de veículos e máquinas.' },
+  { titulo: 'Anulação de Leilões', icone: 'gavel', texto: 'Combate a irregularidades em leilões judiciais e extrajudiciais.' },
+  { titulo: 'Direito Bancário Rural', icone: 'seedling', texto: 'Prorrogação de dívidas e operações de crédito rural.' },
+  { titulo: 'Terceiro Setor', icone: 'people', texto: 'Assessoria jurídica a ONGs, Fundações e Associações (CEBAS, convênios, compliance).' },
+  { titulo: 'Direito Empresarial', icone: 'building', texto: 'Soluções para empresas em relações com instituições financeiras.' },
 ]
 
 export const diferenciais = [
-  { titulo: 'Atendimento humanizado', texto: 'Escuta atenta e comunicação clara em cada etapa do seu caso.' },
-  { titulo: 'Estratégia personalizada', texto: 'Cada caso recebe análise própria, sem soluções prontas.' },
-  { titulo: 'Transparência', texto: 'Você acompanha o andamento do processo com relatórios frequentes.' },
+  { titulo: 'Defesa estratégica do devedor', texto: 'Atuação técnica para proteger seu patrimônio frente a bancos e credores.' },
+  { titulo: 'Atendimento personalizado', texto: 'Cada caso recebe análise própria, com comunicação clara em todas as etapas.' },
+  { titulo: 'Foco no agronegócio', texto: 'Experiência com crédito rural e a realidade do produtor mato-grossense.' },
   { titulo: 'Atendimento online', texto: 'Consultas por vídeo e assinatura digital, de onde você estiver.' },
+]
+
+// Placeholder — substituir por artigos reais (ou integrar com um blog/CMS depois)
+export const artigos = [
+  { titulo: 'Juros abusivos: como identificar no seu contrato bancário', categoria: 'Direito Bancário', resumo: 'Entenda quais encargos podem ser revistos judicialmente e quando vale a pena agir.' },
+  { titulo: 'Prorrogação de dívidas rurais: o que diz a lei', categoria: 'Crédito Rural', resumo: 'O produtor tem direito ao alongamento em casos de frustração de safra. Saiba como.' },
+  { titulo: 'CEBAS: o que sua entidade precisa saber', categoria: 'Terceiro Setor', resumo: 'Requisitos, benefícios e cuidados para obter e manter a certificação.' },
 ]

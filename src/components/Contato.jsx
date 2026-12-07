@@ -1,5 +1,5 @@
 import { FaWhatsapp, FaEnvelope, FaMapMarkerAlt, FaClock } from 'react-icons/fa'
-import { contato } from '../data/site'
+import { contato, areas } from '../data/site'
 
 export default function Contato() {
   return (
@@ -15,7 +15,7 @@ export default function Contato() {
           <ul className="contato__list">
             <li><FaWhatsapp /> <a href={`https://wa.me/${contato.whatsapp}`} target="_blank" rel="noreferrer">{contato.telefone}</a></li>
             <li><FaEnvelope /> <a href={`mailto:${contato.email}`}>{contato.email}</a></li>
-            <li><FaMapMarkerAlt /> {contato.endereco}</li>
+            <li><FaMapMarkerAlt /> {contato.cidades.join(' • ')}</li>
             <li><FaClock /> {contato.horario}</li>
           </ul>
         </div>
@@ -26,11 +26,7 @@ export default function Contato() {
           <label>Assunto
             <select name="assunto" defaultValue="">
               <option value="" disabled>Selecione</option>
-              <option>Família</option>
-              <option>Inventário</option>
-              <option>Consumidor</option>
-              <option>Imobiliário</option>
-              <option>Trabalhista</option>
+              {areas.map((a) => <option key={a.titulo}>{a.titulo}</option>)}
               <option>Outro</option>
             </select>
           </label>

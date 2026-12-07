@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react'
 import { HiMenuAlt3, HiX } from 'react-icons/hi'
+import logo from '../assets/logo.png'
 import { contato } from '../data/site'
 
 const links = [
   { href: '#inicio', label: 'Início' },
-  { href: '#sobre', label: 'Sobre' },
-  { href: '#areas', label: 'Áreas de atuação' },
-  { href: '#diferenciais', label: 'Diferenciais' },
+  { href: '#sobre', label: 'Sobre o Escritório' },
+  { href: '#areas', label: 'Áreas de Atuação' },
+  { href: '#artigos', label: 'Artigos e Notícias' },
   { href: '#contato', label: 'Contato' },
 ]
 
@@ -25,10 +26,10 @@ export default function Navbar() {
     <header className={`navbar ${scrolled ? 'navbar--solid' : ''} ${open ? 'navbar--open' : ''}`}>
       <div className="container navbar__inner">
         <a href="#inicio" className="navbar__logo" onClick={() => setOpen(false)}>
-          <span className="navbar__logo-mark">P</span>
+          <img src={logo} alt="" width="64" height="47" />
           <span>
-            {contato.nome}
-            <small>Advocacia</small>
+            {contato.nomeCurto}
+            <small>{contato.subtitulo}</small>
           </span>
         </a>
 
@@ -44,7 +45,7 @@ export default function Navbar() {
             target="_blank"
             rel="noreferrer"
           >
-            Agendar consulta
+            Fale com o Escritório
           </a>
         </nav>
 

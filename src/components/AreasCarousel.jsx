@@ -4,18 +4,19 @@ import 'swiper/css'
 import 'swiper/css/navigation'
 import 'swiper/css/pagination'
 import {
-  FaBalanceScale, FaGavel, FaHome, FaBriefcase, FaShoppingCart, FaScroll, FaUsers,
-} from 'react-icons/fa'
+  PiBank, PiHandshake, PiFileMagnifyingGlass, PiCar, PiGavel, PiPlant, PiUsersThree, PiBuildings,
+} from 'react-icons/pi'
 import { areas } from '../data/site'
 
 const icones = {
-  scale: FaBalanceScale,
-  gavel: FaGavel,
-  house: FaHome,
-  briefcase: FaBriefcase,
-  cart: FaShoppingCart,
-  scroll: FaScroll,
-  family: FaUsers,
+  bank: PiBank,
+  handshake: PiHandshake,
+  contract: PiFileMagnifyingGlass,
+  car: PiCar,
+  gavel: PiGavel,
+  seedling: PiPlant,
+  people: PiUsersThree,
+  building: PiBuildings,
 }
 
 export default function AreasCarousel() {
@@ -23,8 +24,8 @@ export default function AreasCarousel() {
     <section id="areas" className="section areas">
       <div className="container">
         <div className="section__head">
-          <p className="eyebrow">Áreas de atuação</p>
-          <h2>Como posso te ajudar</h2>
+          <p className="eyebrow">Áreas de Atuação</p>
+          <h2>Nossas Áreas de Atuação</h2>
         </div>
 
         <Swiper
@@ -38,11 +39,12 @@ export default function AreasCarousel() {
           breakpoints={{
             640: { slidesPerView: 2 },
             1024: { slidesPerView: 3 },
+            1280: { slidesPerView: 4 },
           }}
           className="areas__swiper"
         >
           {areas.map((a) => {
-            const Icone = icones[a.icone] ?? FaBalanceScale
+            const Icone = icones[a.icone] ?? PiBank
             return (
               <SwiperSlide key={a.titulo}>
                 <article className="area-card">
