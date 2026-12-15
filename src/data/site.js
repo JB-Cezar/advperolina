@@ -19,15 +19,20 @@ export const imagens = {
   banner: 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=2000&q=80',
 }
 
+// Áreas conforme a placa do escritório
 export const areas = [
-  { titulo: 'Direito Bancário', icone: 'bank', texto: 'Defesa em ações de cobrança, execução e monitórias.' },
-  { titulo: 'Gestão do Passivo Bancário', icone: 'handshake', texto: 'Renegociação e reestruturação de dívidas.' },
-  { titulo: 'Revisão de Contratos', icone: 'contract', texto: 'Análise de juros, encargos e cláusulas abusivas.' },
-  { titulo: 'Busca e Apreensão', icone: 'car', texto: 'Defesa em processos de veículos e máquinas.' },
-  { titulo: 'Anulação de Leilões', icone: 'gavel', texto: 'Combate a irregularidades em leilões judiciais e extrajudiciais.' },
-  { titulo: 'Direito Bancário Rural', icone: 'seedling', texto: 'Prorrogação de dívidas e operações de crédito rural.' },
+  { titulo: 'Agronegócio', icone: 'tractor', texto: 'Assessoria ao produtor rural: crédito rural, contratos agrários e prorrogação de dívidas.' },
+  { titulo: 'Regularização Fiduciária', icone: 'house', texto: 'Defesa em alienação fiduciária, consolidação da propriedade e leilões de imóveis e bens.' },
+  { titulo: 'Direito Empresarial', icone: 'building', texto: 'Soluções para empresas em contratos, sociedades e relações com instituições financeiras.' },
+  { titulo: 'Direito Bancário', icone: 'bank', texto: 'Defesa em ações de cobrança, execução e monitórias; revisão de juros e cláusulas abusivas.' },
+  { titulo: 'Direito Tributário', icone: 'receipt', texto: 'Planejamento tributário, defesa em autuações e execuções fiscais.' },
   { titulo: 'Terceiro Setor', icone: 'people', texto: 'Assessoria jurídica a ONGs, Fundações e Associações (CEBAS, convênios, compliance).' },
-  { titulo: 'Direito Empresarial', icone: 'building', texto: 'Soluções para empresas em relações com instituições financeiras.' },
+  { titulo: 'Direito de Família', icone: 'heart', texto: 'Divórcio, guarda, pensão alimentícia, união estável e inventários.' },
+  { titulo: 'Direito Civil', icone: 'scale', texto: 'Contratos, responsabilidade civil, indenizações e cobranças.' },
+  { titulo: 'Direito do Trabalho', icone: 'briefcase', texto: 'Verbas rescisórias, horas extras, vínculo empregatício e defesa de empresas.' },
+  { titulo: 'Direito Previdenciário', icone: 'umbrella', texto: 'Aposentadorias, pensões, auxílios e revisão de benefícios do INSS.' },
+  { titulo: 'Direito do Consumidor', icone: 'cart', texto: 'Cobranças indevidas, negativação, produtos com defeito e serviços não prestados.' },
+  { titulo: 'Direito Penal', icone: 'gavel', texto: 'Defesa criminal em inquéritos e processos, do início ao fim.' },
 ]
 
 export const diferenciais = [

@@ -4,19 +4,24 @@ import 'swiper/css'
 import 'swiper/css/navigation'
 import 'swiper/css/pagination'
 import {
-  PiBank, PiHandshake, PiFileMagnifyingGlass, PiCar, PiGavel, PiPlant, PiUsersThree, PiBuildings,
+  PiTractor, PiHouseLine, PiBuildings, PiBank, PiReceipt, PiUsersThree,
+  PiHeart, PiScales, PiBriefcase, PiUmbrella, PiShoppingCart, PiGavel,
 } from 'react-icons/pi'
 import { areas } from '../data/site'
 
 const icones = {
-  bank: PiBank,
-  handshake: PiHandshake,
-  contract: PiFileMagnifyingGlass,
-  car: PiCar,
-  gavel: PiGavel,
-  seedling: PiPlant,
-  people: PiUsersThree,
+  tractor: PiTractor,
+  house: PiHouseLine,
   building: PiBuildings,
+  bank: PiBank,
+  receipt: PiReceipt,
+  people: PiUsersThree,
+  heart: PiHeart,
+  scale: PiScales,
+  briefcase: PiBriefcase,
+  umbrella: PiUmbrella,
+  cart: PiShoppingCart,
+  gavel: PiGavel,
 }
 
 export default function AreasCarousel() {
