@@ -6,6 +6,8 @@
   --gold-dark: #a87f34;
   --champagne: #e5c77e; /* Champagne */
   --cream: #f8f5ee;     /* Marfim */
+  --brown: #583e29;     /* Marrom da placa (topo) */
+  --brown-dark: #40291e;/* Marrom da placa (base) */
   --text: #2a2f36;
   --muted: #6b7280;
   --white: #ffffff;
@@ -152,12 +154,16 @@ h3 { font-size: 1.5rem; }
 
 /* ---------- Sobre ---------- */
 .sobre__grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: center; }
-.sobre__img { position: relative; }
-.sobre__img img { border-radius: var(--radius); aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
+.sobre__img { position: relative; z-index: 0; }
+.sobre__img::before {
+  content: ''; position: absolute; inset: 24px -24px -24px 24px; border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--brown), var(--brown-dark)); z-index: -1;
+}
+.sobre__img img { border-radius: var(--radius); aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; width: 100%; }
 .sobre__badge {
   position: absolute; right: -24px; bottom: 32px;
   background: var(--navy); color: var(--white); padding: 20px 26px; border-radius: var(--radius);
-  border-left: 3px solid var(--gold);
+  border-left: 3px solid var(--gold); box-shadow: 0 10px 30px rgba(0,0,0,.25);
 }
 .sobre__badge { display: flex; align-items: center; gap: 14px; }
 .sobre__badge svg { color: var(--gold); font-size: 1.6rem; }
@@ -201,12 +207,18 @@ h3 { font-size: 1.5rem; }
 }
 
 /* ---------- Diferenciais ---------- */
+.diferenciais { background: linear-gradient(180deg, var(--brown), var(--brown-dark)); color: rgba(255,255,255,.8); }
+.diferenciais h2, .diferenciais h3 { color: var(--champagne); }
 .diferenciais__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
-.diferencial { border-top: 1px solid var(--champagne); padding-top: 24px; }
+.diferencial { border-top: 1px solid rgba(229,199,126,.5); padding-top: 24px; }
 .diferencial__num { font-family: var(--serif); font-size: 2.2rem; color: var(--gold); }
-.diferencial p { color: var(--muted); font-size: .95rem; }
-@media (max-width: 900px) { .diferenciais__grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .diferenciais__grid { grid-template-columns: 1fr; } }
+.diferencial p { color: rgba(255,255,255,.75); font-size: .95rem; }
+@media (max-width: 900px) { .diferenciais { background: linear-gradient(180deg, var(--brown), var(--brown-dark)); color: rgba(255,255,255,.8); }
+.diferenciais h2, .diferenciais h3 { color: var(--champagne); }
+.diferenciais__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .diferenciais { background: linear-gradient(180deg, var(--brown), var(--brown-dark)); color: rgba(255,255,255,.8); }
+.diferenciais h2, .diferenciais h3 { color: var(--champagne); }
+.diferenciais__grid { grid-template-columns: 1fr; } }
 
 /* ---------- Banner parallax ---------- */
 .banner { padding: 140px 0; color: var(--white); text-align: center; }
@@ -262,7 +274,7 @@ h3 { font-size: 1.5rem; }
 .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .footer a:hover { color: var(--gold); }
 .footer__social { display: flex; gap: 14px; font-size: 1.3rem; margin-top: 16px; }
-.footer__copy { text-align: center; border-top: 1px solid rgba(255,255,255,.1); margin: 48px 0 0; padding-top: 24px; font-size: .8rem; }
+.footer__copy { text-align: center; margin: 48px 0 -24px; padding: 18px 16px; font-size: .8rem; background: var(--brown-dark); color: var(--champagne); }
 @media (max-width: 800px) { .footer__grid { grid-template-columns: 1fr; } }
 
 /* ---------- WhatsApp flutuante ---------- */

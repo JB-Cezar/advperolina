@@ -3,21 +3,20 @@ export const contato = {
   nome: 'Dra. Perolina Cezar Neta Crescêncio',
   nomeCurto: 'Dra. Perolina Crescêncio',
   subtitulo: 'Advocacia & Consultoria',
-  oab: 'OAB/MT 00.000', // TODO: número real da OAB
-  telefone: '(65) 9 9999-0000', // TODO: número real
-  whatsapp: '5565999990000', // só números, com DDI + DDD — TODO
+  oab: 'OAB/MT 24.216/O',
+  telefone: '(65) 99256-3651',
+  whatsapp: '5565992563651', // só números, com DDI + DDD
   email: 'contato@perolinacrescencio.adv.br', // TODO
   cidades: ['Cuiabá/MT', 'Primavera do Leste/MT'],
   horario: 'Seg. a Sex. — 08:00 às 18:00',
   instagram: 'https://instagram.com/',
 }
 
-// Imagens sem pessoas (a foto do banner de referência NÃO é da Dra. Perolina).
-// Quando houver foto profissional dela, troque `sobre` pelo arquivo em src/assets.
+// A foto da Dra. Perolina fica em src/assets/perolina.jpg (usada na seção Sobre).
+// Atenção: a pessoa do banner de referência NÃO é a Dra. Perolina — não usar.
 export const imagens = {
   hero: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=80',
   banner: 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=2000&q=80',
-  sobre: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80',
 }
 
 export const areas = [

@@ -1,12 +1,13 @@
 import { FaMapMarkerAlt } from 'react-icons/fa'
-import { imagens, contato } from '../data/site'
+import foto from '../assets/perolina.jpg'
+import { contato } from '../data/site'
 
 export default function Sobre() {
   return (
     <section id="sobre" className="section sobre">
       <div className="container sobre__grid">
         <div className="sobre__img">
-          <img src={imagens.sobre} alt="Análise de contratos e documentos" loading="lazy" />
+          <img src={foto} alt={contato.nome} loading="lazy" width="640" height="640" />
           <div className="sobre__badge">
             <FaMapMarkerAlt />
             <span>{contato.cidades.map((c) => <b key={c}>{c}</b>)}</span>
