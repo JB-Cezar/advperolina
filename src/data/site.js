@@ -1,50 +1,113 @@
-// Dados centrais do site — edite aqui telefone, e-mail, endereço etc.
+// Dados centrais do site — edite aqui telefone, e-mail, endereço, textos etc.
+
 export const contato = {
-  nome: 'Dra. Perolina Cezar Neta Crescêncio',
-  nomeCurto: 'Dra. Perolina Crescêncio',
+  nome: 'Perolina Cezar Crescêncio',
+  titulo: 'Dra. Perolina Cezar Crescêncio',
   subtitulo: 'Advocacia & Consultoria',
   oab: 'OAB/MT 24.216/O',
+  telefoneFixo: '(65) 3623-7787',
   telefone: '(65) 99256-3651',
   whatsapp: '5565992563651', // só números, com DDI + DDD
-  email: 'contato@perolinacrescencio.adv.br', // TODO
-  cidades: ['Cuiabá/MT', 'Primavera do Leste/MT'],
-  horario: 'Seg. a Sex. — 08:00 às 18:00',
-  instagram: 'https://instagram.com/',
+  mensagemWhatsapp: 'Olá, vim pelo site e gostaria de atendimento.',
+  email: 'perolinacezar@gmail.com',
+  instagram: 'https://instagram.com/dra.perolinacezaradv',
+  instagramUser: '@dra.perolinacezaradv',
 }
 
-// A foto da Dra. Perolina fica em src/assets/perolina.jpg (usada na seção Sobre).
+export const whatsappLink = `https://wa.me/${contato.whatsapp}?text=${encodeURIComponent(contato.mensagemWhatsapp)}`
+
+export const unidades = [
+  {
+    nome: 'Cuiabá',
+    tipo: 'Sede',
+    endereco: 'Pç. Conde de Azambuja, 61 — Centro Norte',
+    cidade: 'Cuiabá/MT — CEP 78005-090',
+    mapa: 'Praça Conde de Azambuja, 61, Centro Norte, Cuiabá, MT, 78005-090',
+  },
+  {
+    nome: 'Primavera do Leste',
+    tipo: 'Escritório',
+    endereco: 'Av. Paraná, 1740, Qd. 02, Lt. 102/A — Parque das Águas',
+    cidade: 'Primavera do Leste/MT — CEP 78850-000',
+    mapa: 'Avenida Paraná, 1740, Parque das Águas, Primavera do Leste, MT, 78850-000',
+  },
+]
+
+export const mapaLink = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`
+export const mapaEmbed = (q) => `https://maps.google.com/maps?q=${encodeURIComponent(q)}&z=16&output=embed`
+
+// A foto da Dra. Perolina fica em src/assets/perolina.jpg.
 // Atenção: a pessoa do banner de referência NÃO é a Dra. Perolina — não usar.
 export const imagens = {
   hero: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=80',
   banner: 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=2000&q=80',
 }
 
-// Áreas conforme a placa do escritório
-export const areas = [
-  { titulo: 'Agronegócio', icone: 'tractor', texto: 'Assessoria ao produtor rural: crédito rural, contratos agrários e prorrogação de dívidas.' },
-  { titulo: 'Regularização Fiduciária', icone: 'house', texto: 'Defesa em alienação fiduciária, consolidação da propriedade e leilões de imóveis e bens.' },
-  { titulo: 'Direito Empresarial', icone: 'building', texto: 'Soluções para empresas em contratos, sociedades e relações com instituições financeiras.' },
-  { titulo: 'Direito Bancário', icone: 'bank', texto: 'Defesa em ações de cobrança, execução e monitórias; revisão de juros e cláusulas abusivas.' },
-  { titulo: 'Direito Tributário', icone: 'receipt', texto: 'Planejamento tributário, defesa em autuações e execuções fiscais.' },
-  { titulo: 'Terceiro Setor', icone: 'people', texto: 'Assessoria jurídica a ONGs, Fundações e Associações (CEBAS, convênios, compliance).' },
-  { titulo: 'Direito de Família', icone: 'heart', texto: 'Divórcio, guarda, pensão alimentícia, união estável e inventários.' },
-  { titulo: 'Direito Civil', icone: 'scale', texto: 'Contratos, responsabilidade civil, indenizações e cobranças.' },
-  { titulo: 'Direito do Trabalho', icone: 'briefcase', texto: 'Verbas rescisórias, horas extras, vínculo empregatício e defesa de empresas.' },
-  { titulo: 'Direito Previdenciário', icone: 'umbrella', texto: 'Aposentadorias, pensões, auxílios e revisão de benefícios do INSS.' },
-  { titulo: 'Direito do Consumidor', icone: 'cart', texto: 'Cobranças indevidas, negativação, produtos com defeito e serviços não prestados.' },
-  { titulo: 'Direito Penal', icone: 'gavel', texto: 'Defesa criminal em inquéritos e processos, do início ao fim.' },
-]
-
+// Diferenciais — textos da própria Dra. Perolina (proposta de honorários)
 export const diferenciais = [
-  { titulo: 'Defesa estratégica do devedor', texto: 'Atuação técnica para proteger seu patrimônio frente a bancos e credores.' },
-  { titulo: 'Atendimento personalizado', texto: 'Cada caso recebe análise própria, com comunicação clara em todas as etapas.' },
-  { titulo: 'Foco no agronegócio', texto: 'Experiência com crédito rural e a realidade do produtor mato-grossense.' },
-  { titulo: 'Atendimento online', texto: 'Consultas por vídeo e assinatura digital, de onde você estiver.' },
+  { titulo: 'Estratégia antes do processo', texto: 'Diagnóstico completo antes de qualquer medida, para escolher o caminho com melhor resultado.' },
+  { titulo: 'Visual Law', texto: 'Relatórios, planilhas e peças visuais que tornam o caso claro para o cliente, o banco e o juiz.' },
+  { titulo: 'Atendimento direto', texto: 'Contato próximo com a advogada responsável em todas as etapas.' },
 ]
 
-// Placeholder — substituir por artigos reais (ou integrar com um blog/CMS depois)
-export const artigos = [
-  { titulo: 'Juros abusivos: como identificar no seu contrato bancário', categoria: 'Direito Bancário', resumo: 'Entenda quais encargos podem ser revistos judicialmente e quando vale a pena agir.' },
-  { titulo: 'Prorrogação de dívidas rurais: o que diz a lei', categoria: 'Crédito Rural', resumo: 'O produtor tem direito ao alongamento em casos de frustração de safra. Saiba como.' },
-  { titulo: 'CEBAS: o que sua entidade precisa saber', categoria: 'Terceiro Setor', resumo: 'Requisitos, benefícios e cuidados para obter e manter a certificação.' },
+// Especialidade: Gestão do Passivo Bancário
+export const passivo = {
+  servicos: [
+    { titulo: 'Negociação extrajudicial', texto: 'Refinanciamento, carência e alongamento de operações, com propostas fundamentadas por linha de crédito.' },
+    { titulo: 'Recuperação de valores', texto: 'Devolução de valores cobrados a maior e correção de encargos, tarifas e valores liberados.' },
+    { titulo: 'Proteção patrimonial', texto: 'Blindagem contra o vencimento antecipado e defesa judicial quando necessária.' },
+    { titulo: 'Gestão contínua', texto: 'Acompanhamento das operações, vencimentos e cobranças ao longo dos contratos.' },
+  ],
+  pontos: [
+    'Bônus de adimplência do FCO não abatido nas parcelas',
+    'Juros cobrados acima da taxa pactuada',
+    'Diferença entre o valor contratado e o efetivamente creditado',
+    'Seguros e produtos vinculados como condição para liberar o crédito',
+    'Exigências de garantia impossíveis de cumprir',
+    'Risco de vencimento antecipado cruzado entre contratos',
+  ],
+}
+
+// Áreas de atuação (conforme a placa), agrupadas por público
+export const publicos = [
+  {
+    titulo: 'Empresas e Agronegócio',
+    icone: 'building',
+    texto: 'Proteção do caixa, do crédito e do patrimônio de empresas e produtores rurais.',
+    areas: ['Direito Bancário', 'Gestão do Passivo Bancário', 'Agronegócio', 'Regularização Fiduciária', 'Direito Empresarial', 'Direito Tributário', 'Direito do Trabalho (defesa de empresas)'],
+  },
+  {
+    titulo: 'Pessoas e Famílias',
+    icone: 'family',
+    texto: 'Orientação próxima e clara para as questões que mais importam na sua vida.',
+    areas: ['Direito de Família', 'Direito Civil', 'Direito do Consumidor', 'Direito Previdenciário', 'Direito Penal'],
+  },
+  {
+    titulo: 'Terceiro Setor',
+    icone: 'people',
+    texto: 'Segurança jurídica para entidades sem fins lucrativos.',
+    areas: ['ONGs, Fundações e Associações', 'CEBAS', 'Convênios e parcerias', 'Compliance'],
+  },
+]
+
+export const etapas = [
+  { titulo: 'Diagnóstico', texto: 'Análise dos contratos e documentos para entender o cenário completo.' },
+  { titulo: 'Estratégia', texto: 'Plano de trabalho escrito, com caminhos possíveis e prazos claros.' },
+  { titulo: 'Atuação', texto: 'Medidas extrajudiciais e judiciais, com cada minuta revisada antes da assinatura.' },
+  { titulo: 'Acompanhamento', texto: 'Relatórios em linguagem simples e contato direto em todas as fases.' },
+]
+
+export const atuacao = [
+  { estado: 'Mato Grosso', destaque: 'Sede em Cuiabá · Escritório em Primavera do Leste', cidades: 'Cuiabá, Rondonópolis, Primavera do Leste, Poxoréu, Pedra Preta e Nova Galileia' },
+  { estado: 'Mato Grosso do Sul', cidades: 'Campo Grande, Paraíso das Águas e Chapadão do Sul' },
+  { estado: 'Goiás', cidades: 'Goiânia' },
+  { estado: 'Sul e Sudeste', cidades: 'Santa Catarina, Curitiba e São Paulo' },
+]
+
+export const faq = [
+  { p: 'Como funciona a primeira consulta?', r: 'Você entra em contato pelo WhatsApp ou telefone, conta brevemente o seu caso e agendamos uma conversa, presencial ou por vídeo. Nela entendemos a situação e explicamos os caminhos possíveis.' },
+  { p: 'Vocês atendem fora de Cuiabá?', r: 'Sim. Além da sede em Cuiabá e do escritório em Primavera do Leste, atuamos em outras cidades de MT, MS, GO, PR, SC e SP. Com o processo eletrônico, é possível atuar em todos os tribunais do país.' },
+  { p: 'O que levar para a análise de um contrato bancário?', r: 'Os contratos ou cédulas de crédito, extratos da operação, comprovantes de pagamento, apólices de seguro vinculadas e eventuais notificações do banco. Se não tiver tudo, não tem problema: orientamos como solicitar.' },
+  { p: 'Estou com parcelas em dia. Ainda assim vale a pena revisar?', r: 'Sim. Estar em dia é uma vantagem na negociação, e a revisão pode identificar cobranças indevidas e oportunidades de reorganizar o crédito antes que o caixa aperte.' },
+  { p: 'O atendimento pode ser online?', r: 'Sim. Reuniões por vídeo, envio de documentos e assinatura digital permitem acompanhar todo o caso de onde você estiver.' },
 ]

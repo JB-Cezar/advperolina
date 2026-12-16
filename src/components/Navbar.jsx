@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react'
 import { HiMenuAlt3, HiX } from 'react-icons/hi'
 import logo from '../assets/logo.png'
-import { contato } from '../data/site'
+import { contato, whatsappLink } from '../data/site'
 
 const links = [
-  { href: '#inicio', label: 'Início' },
-  { href: '#sobre', label: 'Sobre o Escritório' },
+  { href: '#sobre', label: 'Sobre' },
   { href: '#areas', label: 'Áreas de Atuação' },
-  { href: '#artigos', label: 'Artigos e Notícias' },
+  { href: '#como-trabalho', label: 'Como Trabalho' },
+  { href: '#onde-atuamos', label: 'Onde Atuamos' },
   { href: '#contato', label: 'Contato' },
 ]
 
@@ -28,8 +28,8 @@ export default function Navbar() {
         <a href="#inicio" className="navbar__logo" onClick={() => setOpen(false)}>
           <img src={logo} alt="" width="64" height="47" />
           <span>
-            {contato.nomeCurto}
-            <small>{contato.subtitulo}</small>
+            {contato.nome}
+            <small>Advocacia · {contato.oab}</small>
           </span>
         </a>
 
@@ -39,12 +39,7 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
-          <a
-            className="btn btn--gold navbar__cta"
-            href={`https://wa.me/${contato.whatsapp}`}
-            target="_blank"
-            rel="noreferrer"
-          >
+          <a className="btn btn--gold navbar__cta" href={whatsappLink} target="_blank" rel="noreferrer">
             Fale com o Escritório
           </a>
         </nav>

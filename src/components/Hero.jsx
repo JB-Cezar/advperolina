@@ -1,38 +1,39 @@
 import { FaWhatsapp, FaMapMarkerAlt } from 'react-icons/fa'
-import logo from '../assets/logo.png'
-import { imagens, contato } from '../data/site'
+import foto from '../assets/perolina.jpg'
+import { imagens, contato, whatsappLink, unidades } from '../data/site'
 
 export default function Hero() {
   return (
-    <section
-      id="inicio"
-      className="hero parallax"
-      style={{ backgroundImage: `url(${imagens.hero})` }}
-    >
+    <section id="inicio" className="hero parallax" style={{ backgroundImage: `url(${imagens.hero})` }}>
       <div className="hero__overlay" />
-      <div className="container hero__content">
-        <img className="hero__logo" src={logo} alt="Logo Dra. Perolina Crescêncio" />
-        <p className="hero__name">{contato.nome}</p>
-        <p className="hero__sub">{contato.subtitulo}</p>
-
-        <h1>
-          Soluções jurídicas em <em>Direito Bancário e Terceiro Setor</em>
-        </h1>
-        <p className="hero__lead">
-          Defesa estratégica do devedor, gestão do passivo bancário e assessoria jurídica
-          especializada para entidades do Terceiro Setor (ONGs, Fundações e Associações).
-        </p>
-        <div className="hero__actions">
-          <a className="btn btn--gold" href={`https://wa.me/${contato.whatsapp}`} target="_blank" rel="noreferrer">
-            <FaWhatsapp /> Fale com o Escritório
-          </a>
-          <a className="btn btn--outline" href="#areas">
-            Áreas de Atuação
-          </a>
+      <div className="container hero__grid">
+        <div className="hero__content">
+          <p className="eyebrow">Advocacia estratégica · {contato.oab}</p>
+          <h1>
+            Gestão do passivo bancário e defesa patrimonial
+            <em> para empresas e produtores rurais em Mato Grosso</em>
+          </h1>
+          <p className="hero__lead">
+            Auditoria de contratos, revisão de encargos, negociação com bancos e cooperativas e
+            defesa em execuções — com estratégia definida antes de qualquer medida.
+          </p>
+          <div className="hero__actions">
+            <a className="btn btn--gold" href={whatsappLink} target="_blank" rel="noreferrer">
+              <FaWhatsapp /> Fale com o Escritório
+            </a>
+            <a className="btn btn--outline" href="#areas">Áreas de Atuação</a>
+          </div>
+          <p className="hero__cidades">
+            <FaMapMarkerAlt /> {unidades.map((u) => u.nome).join(' • ')}
+          </p>
         </div>
-        <p className="hero__cidades">
-          <FaMapMarkerAlt /> {contato.cidades.join(' • ')}
-        </p>
+        <figure className="hero__foto">
+          <img src={foto} alt={contato.titulo} width="640" height="640" />
+          <figcaption>
+            <strong>{contato.titulo}</strong>
+            <span>Advogada · {contato.oab}</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
   )
