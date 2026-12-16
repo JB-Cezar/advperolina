@@ -50,9 +50,9 @@ function Cookies() {
         de terceiros podem gravar cookies ou registrar dados técnicos (como endereço IP):
       </p>
       <ul>
-        <li><strong>Google Maps</strong> — mapas das unidades. Só é carregado se você aceitar.</li>
-        <li><strong>Google Fonts</strong> — fontes do site (não grava cookies).</li>
-        <li><strong>Unsplash</strong> — imagem de fundo do topo (não grava cookies).</li>
+        <li><strong>Google Maps</strong>: mapas das unidades. Só é carregado se você aceitar.</li>
+        <li><strong>Google Fonts</strong>: fontes do site (não grava cookies).</li>
+        <li><strong>Unsplash</strong>: imagem de fundo do topo (não grava cookies).</li>
       </ul>
       <p>
         Sua escolha fica salva apenas no seu navegador. Situação atual:{' '}

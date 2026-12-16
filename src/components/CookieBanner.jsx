@@ -6,7 +6,7 @@ export default function CookieBanner() {
   return (
     <div className="cookie" role="region" aria-label="Aviso de cookies">
       <p>
-        Usamos serviços de terceiros, como o Google Maps, que podem gravar cookies. Veja a{' '}
+        O mapa do Google pode gravar cookies. Veja a{' '}
         <a href="#cookies">Política de Cookies</a>.
       </p>
       <div className="cookie__acoes">

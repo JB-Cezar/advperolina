@@ -9,7 +9,7 @@ export default function MapaUnidade({ unidade }) {
     return (
       <iframe
         className="mapa"
-        title={`Mapa — ${unidade.nome}`}
+        title={`Mapa de ${unidade.nome}`}
         src={mapaEmbed(unidade.mapa)}
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
@@ -19,7 +19,7 @@ export default function MapaUnidade({ unidade }) {
 
   return (
     <div className="mapa mapa--bloqueado">
-      <strong>Mapa — {unidade.nome}</strong>
+      <strong>Mapa de {unidade.nome}</strong>
       <span>O mapa do Google usa cookies de terceiros.</span>
       <button type="button" className="link" onClick={() => setCookieConsent('aceito')}>Carregar mapa</button>
       <a className="link" href={mapaLink(unidade.mapa)} target="_blank" rel="noreferrer">Abrir no Google Maps</a>

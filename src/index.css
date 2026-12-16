@@ -20,7 +20,7 @@
   --white: #ffffff;
   --radius: 10px;
   --nav-h: 76px;
-  --serif: 'Cormorant Garamond', Georgia, serif;
+  --serif: 'EB Garamond', Georgia, serif;
   --sans: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
@@ -334,7 +334,14 @@ h3 { font-size: 1.45rem; }
 .cookie p { margin: 0 0 12px; }
 .cookie a { color: var(--gold-light); text-decoration: underline; }
 .cookie__acoes { display: flex; gap: 10px; justify-content: flex-end; }
-@media (max-width: 520px) { .cookie { right: 16px; max-width: none; bottom: 88px; } }
+@media (max-width: 640px) {
+  .cookie { left: 0; right: 0; bottom: 0; max-width: none; border-radius: 0; border-width: 1px 0 0; padding: 12px 16px; font-size: .8rem;
+    display: flex; align-items: center; gap: 12px; }
+  .cookie p { margin: 0; flex: 1; }
+  .cookie__acoes { flex-direction: column; gap: 6px; }
+  .cookie .btn--sm { padding: 6px 14px; }
+  body:has(.cookie) .whats-float { bottom: 96px; }
+}
 
 /* ---------- Políticas (janela) ---------- */
 .modal { position: fixed; inset: 0; z-index: 200; background: rgba(11,25,40,.72); display: grid; place-items: center; padding: 16px; }
