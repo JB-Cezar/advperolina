@@ -136,7 +136,7 @@ h3 { font-size: 1.45rem; }
 
 /* ---------- Abertura ---------- */
 .hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; color: var(--white); background-color: var(--navy); }
-.hero__overlay { position: absolute; inset: 0; background: linear-gradient(110deg, rgba(16,35,51,.96) 0%, rgba(16,35,51,.9) 55%, rgba(16,35,51,.78) 100%); }
+.hero__overlay { position: absolute; inset: 0; background: linear-gradient(110deg, rgba(16,35,51,.95) 0%, rgba(16,35,51,.86) 50%, rgba(16,35,51,.7) 100%); }
 .hero__grid {
   position: relative; display: grid; grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: center;
   padding: calc(var(--nav-h) + 48px) 0 72px;

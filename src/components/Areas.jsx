@@ -3,8 +3,8 @@ import { publicos } from '../data/site'
 
 const icones = { building: PiBuildings, heart: PiHeart, sparkle: PiSparkle }
 
-// Estátua da Justiça como fundo fixo (parallax), a mesma imagem da abertura antiga
-const fundo = 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=75&fm=webp'
+// Estante de livros jurídicos como fundo fixo (parallax)
+const fundo = 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1600&q=70&fm=webp'
 
 export default function Areas() {
   return (

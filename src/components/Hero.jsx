@@ -1,7 +1,8 @@
 import foto from '../assets/perolina.webp'
 import { contato, whatsappLink } from '../data/site'
 
-const textura = 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1600&q=70&fm=webp'
+// Estátua da Justiça como fundo fixo (parallax)
+const textura = 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=75&fm=webp'
 
 export default function Hero() {
   return (
