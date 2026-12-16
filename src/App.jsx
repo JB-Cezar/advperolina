@@ -1,19 +1,20 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Sobre from './components/Sobre'
-import Especialidade from './components/Especialidade'
 import Areas from './components/Areas'
 import ComoTrabalho from './components/ComoTrabalho'
-import Banner from './components/Banner'
+import VisualLaw from './components/VisualLaw'
 import OndeAtuamos from './components/OndeAtuamos'
 import Faq from './components/Faq'
 import Contato from './components/Contato'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
-import Privacidade from './components/Privacidade'
+import Politicas from './components/Politicas'
+import CookieBanner from './components/CookieBanner'
 
-// A seção <Artigos /> está pronta em components/Artigos.jsx, mas fica escondida
-// até termos o blog com conteúdo real.
+// Seção 07 · Artigos: está pronta em components/Artigos.jsx, mas o modelo pede para
+// publicar só com os textos completos. Para ativar: importe e coloque <Artigos />
+// depois de <OndeAtuamos /> e adicione o link "Artigos" no Navbar e no Footer.
 
 export default function App() {
   return (
@@ -22,17 +23,17 @@ export default function App() {
       <main>
         <Hero />
         <Sobre />
-        <Especialidade />
         <Areas />
         <ComoTrabalho />
-        <Banner />
+        <VisualLaw />
         <OndeAtuamos />
         <Faq />
         <Contato />
       </main>
       <Footer />
       <WhatsAppButton />
-      <Privacidade />
+      <CookieBanner />
+      <Politicas />
     </>
   )
 }

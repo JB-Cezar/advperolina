@@ -1,36 +1,37 @@
-import { FaWhatsapp, FaMapMarkerAlt } from 'react-icons/fa'
-import foto from '../assets/perolina.jpg'
-import { imagens, contato, whatsappLink, unidades } from '../data/site'
+import foto from '../assets/perolina.webp'
+import { contato, whatsappLink } from '../data/site'
+
+const textura = 'https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1600&q=70&fm=webp'
 
 export default function Hero() {
   return (
-    <section id="inicio" className="hero parallax" style={{ backgroundImage: `url(${imagens.hero})` }}>
+    <section id="inicio" className="hero parallax" style={{ backgroundImage: `url(${textura})` }}>
       <div className="hero__overlay" />
       <div className="container hero__grid">
         <div className="hero__content">
-          <p className="eyebrow">Advocacia estratégica · {contato.oab}</p>
+          <p className="eyebrow eyebrow--light">Direito Bancário · Agronegócio · Empresarial · Terceiro Setor</p>
           <h1>
-            Gestão do passivo bancário e defesa patrimonial
-            <em> para empresas e produtores rurais em Mato Grosso</em>
+            Segurança jurídica para quem <em>produz, empreende</em> e cuida de pessoas.
           </h1>
           <p className="hero__lead">
-            Auditoria de contratos, revisão de encargos, negociação com bancos e cooperativas e
-            defesa em execuções — com estratégia definida antes de qualquer medida.
+            Gestão do passivo bancário, defesa patrimonial e assessoria jurídica para empresas,
+            produtores rurais, famílias e entidades do Terceiro Setor, com documentos claros e
+            estratégia explicada em linguagem simples.
           </p>
           <div className="hero__actions">
-            <a className="btn btn--gold" href={whatsappLink} target="_blank" rel="noreferrer">
-              <FaWhatsapp /> Fale com o Escritório
-            </a>
-            <a className="btn btn--outline" href="#areas">Áreas de Atuação</a>
+            <a className="btn btn--gold" href={whatsappLink} target="_blank" rel="noreferrer">Fale com o escritório</a>
+            <a className="btn btn--outline" href="#areas">Conheça as áreas</a>
           </div>
-          <p className="hero__cidades">
-            <FaMapMarkerAlt /> {unidades.map((u) => u.nome).join(' • ')}
-          </p>
+          <ul className="hero__tags">
+            <li>Cuiabá/MT</li>
+            <li>Primavera do Leste/MT</li>
+            <li>Atendimento presencial e on-line</li>
+          </ul>
         </div>
-        <figure className="hero__foto">
-          <img src={foto} alt={contato.titulo} width="640" height="640" />
+        <figure className="foto-card">
+          <img src={foto} alt={`${contato.nomeCompleto}, advogada`} width="640" height="640" />
           <figcaption>
-            <strong>{contato.titulo}</strong>
+            <strong>{contato.nomeCompleto}</strong>
             <span>Advogada · {contato.oab}</span>
           </figcaption>
         </figure>

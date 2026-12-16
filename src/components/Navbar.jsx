@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
 import { HiMenuAlt3, HiX } from 'react-icons/hi'
-import logo from '../assets/logo.png'
+import logo from '../assets/logo.webp'
 import { contato, whatsappLink } from '../data/site'
 
 const links = [
+  { href: '#inicio', label: 'Início' },
   { href: '#sobre', label: 'Sobre' },
-  { href: '#areas', label: 'Áreas de Atuação' },
-  { href: '#como-trabalho', label: 'Como Trabalho' },
-  { href: '#onde-atuamos', label: 'Onde Atuamos' },
+  { href: '#areas', label: 'Áreas' },
+  { href: '#como-trabalho', label: 'Como trabalho' },
+  { href: '#onde-atuamos', label: 'Onde atuamos' },
   { href: '#contato', label: 'Contato' },
 ]
 
@@ -26,21 +27,19 @@ export default function Navbar() {
     <header className={`navbar ${scrolled ? 'navbar--solid' : ''} ${open ? 'navbar--open' : ''}`}>
       <div className="container navbar__inner">
         <a href="#inicio" className="navbar__logo" onClick={() => setOpen(false)}>
-          <img src={logo} alt="" width="64" height="47" />
+          <img src={logo} alt="" width="56" height="41" />
           <span>
-            {contato.nome}
-            <small>Advocacia · {contato.oab}</small>
+            {contato.marca}
+            <small>{contato.subtitulo} · {contato.oab}</small>
           </span>
         </a>
 
         <nav className="navbar__links" aria-label="Principal">
           {links.map((l) => (
-            <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
-              {l.label}
-            </a>
+            <a key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</a>
           ))}
           <a className="btn btn--gold navbar__cta" href={whatsappLink} target="_blank" rel="noreferrer">
-            Fale com o Escritório
+            Fale com o escritório
           </a>
         </nav>
 
