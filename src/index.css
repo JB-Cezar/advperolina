@@ -186,6 +186,10 @@ h3 { font-size: 1.45rem; }
 @media (max-width: 520px) { .institucional { grid-template-columns: 1fr; } }
 
 /* ---------- Áreas ---------- */
+.areas { background-color: var(--navy); }
+.areas__overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16,35,51,.9) 0%, rgba(16,35,51,.82) 50%, rgba(16,35,51,.92) 100%); }
+.areas__inner { position: relative; }
+.areas .publico { background: rgba(24,50,74,.88); backdrop-filter: blur(3px); }
 .areas__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .publico { background: var(--navy-2); border: 1px solid rgba(221,180,88,.35); border-radius: var(--radius); padding: 32px 28px; transition: border-color .3s, transform .3s; }
 .publico:hover { border-color: var(--gold-1); transform: translateY(-3px); }
