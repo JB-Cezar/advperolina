@@ -158,7 +158,8 @@ h3 { font-size: 1.5rem; }
 .hero__lead { font-size: 1.1rem; opacity: .88; max-width: 580px; margin-bottom: 2em; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero__cidades { display: flex; align-items: center; gap: 8px; margin-top: 28px; font-size: .9rem; color: var(--champagne); }
-.hero__foto { margin: 0; position: relative; }
+/* A foto original tem 640×640 px: limitar a largura evita esticar demais (pixelização) */
+.hero__foto { margin: 0; position: relative; width: 100%; max-width: 400px; justify-self: center; }
 .hero__foto img {
   width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%;
   border-radius: 200px 200px var(--radius) var(--radius);
@@ -176,7 +177,7 @@ h3 { font-size: 1.5rem; }
 .hero__foto figcaption span { font-size: .78rem; letter-spacing: .08em; color: rgba(255,255,255,.85); }
 @media (max-width: 900px) {
   .hero__grid { grid-template-columns: 1fr; gap: 40px; }
-  .hero__foto { max-width: 360px; }
+  .hero__foto { max-width: 340px; justify-self: start; }
   .hero__foto figcaption { left: 12px; }
 }
 
