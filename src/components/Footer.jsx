@@ -43,11 +43,9 @@ export default function Footer() {
         </nav>
       </div>
       <div className="container footer__legal">
-        <p>
-          © {ano} {contato.nomeCompleto} · {contato.oab}. Todos os direitos reservados. Conteúdo de
-          caráter exclusivamente informativo, nos termos do Provimento nº 205/2021 do CFOAB.
-        </p>
+        <p>Conteúdo de caráter exclusivamente informativo, nos termos do Provimento nº 205/2021 do CFOAB.</p>
       </div>
+      <p className="footer__copy">© {ano} {contato.nomeCompleto} · {contato.oab}. Todos os direitos reservados.</p>
     </footer>
   )
 }
