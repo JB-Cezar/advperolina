@@ -55,7 +55,6 @@ export const credenciais = [
 export const atuacaoInstitucional = [
   { titulo: 'ABMCJ/MT', texto: 'Secretária-Adjunta da Diretoria Executiva, triênio 2026-2029' },
   { titulo: 'CMDCA', texto: 'Conselheira do Conselho Municipal dos Direitos da Criança e do Adolescente' },
-  { titulo: 'Diagnóstico Precoce do Câncer Infanto-Juvenil', texto: 'Coordenadora técnica e docente por dois anos' },
   { titulo: 'AACC-MT', texto: 'Procuradora Jurídica da Associação de Amigos da Criança com Câncer de Mato Grosso' },
   { titulo: 'Instituto Kurâdomôdo', texto: 'Atuação institucional em cultura e sustentabilidade' },
 ]
